@@ -1,7 +1,6 @@
 # NetBeans
 nbproject/private/
 build/
-dist/
 
 # Java
 *.class
