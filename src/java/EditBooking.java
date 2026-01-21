@@ -1,0 +1,87 @@
+import java.io.IOException; 
+import java.io.PrintWriter; 
+import javax.servlet.ServletException; 
+import javax.servlet.http.HttpServlet; 
+import javax.servlet.http.HttpServletRequest; 
+import javax.servlet.http.HttpServletResponse; 
+import com.amb1.util.DBConnection; 
+
+public class EditBooking extends HttpServlet { 
+    protected void doGet(HttpServletRequest request, HttpServletResponse response) throws 
+ServletException, IOException { 
+        response.setContentType("text/html"); 
+        PrintWriter out = response.getWriter(); 
+  out.println("<html><head><title>Edit Booking</title>"); 
+        out.println("<style>"); 
+        out.println("body {"); 
+        out.println("    font-family: Arial, sans-serif;"); 
+        out.println("    background: url('https://www.openaccessgovernment.org/wp-content/uploads/2023/07/iStock-1354230937-scaled.jpg') no-repeat center center fixed;"); 
+        out.println("    background-size: cover;"); 
+        out.println("    margin: 0;"); 
+        out.println("    padding: 0;"); 
+        out.println("    color: white;"); 
+        out.println("    height: 100vh;"); 
+        out.println("    display: flex;"); 
+        out.println("    justify-content: center;"); 
+        out.println("    align-items: center;"); 
+        out.println("    text-align: center;"); 
+        out.println("    transition: all 0.3s ease-in-out;"); 
+        out.println("}");out.println(".navbar {"); 
+        out.println("    background-color: rgba(0, 0, 0, 0.7);"); 
+        out.println("    padding: 15px 0;"); 
+        out.println("    position: fixed;"); 
+        out.println("    top: 0;"); 
+        out.println("    left: 0;"); 
+        out.println("    right: 0;"); 
+        out.println("    z-index: 100;"); 
+        out.println("    transition: all 0.3s ease-in-out;"); 
+        out.println("}"); out.println(".navbar a {"); 
+        out.println("    color: white;"); 
+        out.println("    text-decoration: none;"); 
+        out.println("    padding: 14px 20px;"); 
+ 
+ 
+        out.println("    font-size: 18px;"); 
+        out.println("    margin: 10px;"); 
+        out.println("    display: inline-block;"); 
+        out.println("    border-radius: 5px;"); 
+        out.println("    transition: background-color 0.3s ease-in-out;"); 
+        out.println("    font-family: 'Times New Roman', Times, serif;"); 
+        out.println("}"); 
+        out.println(".navbar a:hover {"); 
+        out.println("    background-color: #ffcc00;"); 
+        out.println("    transform: scale(1.1);"); 
+        out.println("}"); 
+        out.println(".container {"); 
+        out.println("    background: rgba(255, 255, 255, 0.8);"); 
+        out.println("    padding: 40px;"); 
+        out.println("    border-radius: 10px;"); 
+        out.println("    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);"); 
+        out.println("    width: 70%;"); 
+        out.println("    max-width: 600px;"); 
+        out.println("    margin-top: 100px;"); 
+        out.println("    opacity: 0;"); 
+        out.println("    animation: fadeIn 1s forwards;"); 
+        out.println("}");out.println("h2 {"); 
+        out.println("    color: #333;"); 
+        out.println("    font-family: Times new roman;"); 
+        out.println("    font-size: 32px;"); 
+        out.println("    margin-bottom: 20px;"); 
+        out.println("    text-transform: uppercase;"); 
+        out.println("}");  out.println("p {"); 
+        out.println("    font-family: Times new roman;"); 
+        out.println("color: black;"); 
+        out.println("}"); out.println("h1 {"); 
+        out.println("    font-family: Times new roman;"); 
+         out.println("}");out.println("@keyframes fadeIn {"); 
+        out.println("    from { opacity: 0; }"); 
+        out.println("    to { opacity: 1; }"); 
+        out.println("}"); out.println("</style>"); 
+        out.println("</head><body>"); 
+        out.println("<div class='navbar'>"); 
+        out.println("<a href='book1'>Update Booking</a>"); 
+        out.println("<a href='DeleteBooking'>Delete Booking</a>");   out.println("</div>"); 
+        out.println("<div class='container'>"); 
+        out.println("<h2>Welcome to Edit Booking</h2>"); 
+        out.println("<p>Select an option above to update or delete your booking.</p>"); 
+        out.println("</div>"); out.println("</body></html>");}} 

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ambulance Management System</title>
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Times New Roman', serif;
+  background-image: url('https://media.istockphoto.com/id/1452316636/photo/paramedics-taking-patient-on-stretcher-from-ambulance-to-hospital.jpg?s=612x612&w=0&k=20&c=4oJ_99AB6LfPR0BjMxVRbdnRaDohEUvt8nUG-HPBJOo=');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: #fff;
+  text-align: center;
+}
+
+/* Optional dark overlay to make text readable */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.35);
+  z-index: 0;
+}
+
+/* Text container */
+.text-container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Heading */
+.text-container h1 {
+  font-size: 2.2em;
+  margin: 0;
+  text-shadow: 1px 2px 8px rgba(0,0,0,0.7);
+}
+
+.text-container p {
+  font-size: 1.2em;
+  margin: 0;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
+}
+
+/* Buttons side by side */
+.button-group {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.button-group button {
+  font-family: 'Times New Roman', serif;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  background-color: #28a745;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.button-group button:hover {
+  background-color: #1e7e34;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.button-group button::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255,255,255,0.4) 10%, transparent 10.01%);
+  background-repeat: no-repeat;
+  background-position: 50%;
+  transform: scale(10,10);
+  opacity: 0;
+  transition: transform 0.5s, opacity 1s;
+  border-radius: 50%;
+}
+
+.button-group button:active::after {
+  transform: scale(0,0);
+  opacity: 0.3;
+  transition: 0s;
+}
+
+/* Footer */
+footer {
+  position: absolute;
+  bottom: 10px;
+  color: #fff;
+  font-size: 14px;
+  z-index: 1;
+  text-align: center;
+}
+
+@media(max-width: 600px){
+  .text-container h1 {
+    font-size: 1.8em;
+  }
+  .text-container p {
+    font-size: 1em;
+  }
+  .button-group button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="text-container">
+  <h1>Welcome to Ambulance Management System</h1>
+  <p>Ensuring timely medical assistance for every life</p>
+  <div class="button-group">
+    <button onclick="window.location.href='login'"><i class="fas fa-user"></i> Login</button>
+    <button onclick="window.location.href='register'"><i class="fas fa-clipboard"></i> Register</button>
+  </div>
+</div>
+
+<footer>© 2025 All Rights Reserved</footer>
+
+</body>
+</html>
+
+
