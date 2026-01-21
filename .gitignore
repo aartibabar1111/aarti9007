@@ -1,4 +1,5 @@
-/build/
-
+# NetBeans private files
 /nbproject/private/
+
+# Compiled Java classes
 *.class

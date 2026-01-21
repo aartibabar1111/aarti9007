@@ -1,0 +1,9 @@
+# Ignore Git metadata
+.git
+.gitignore
+
+# Ignore IDE files
+nbproject/private/
+
+# Ignore compiled Java classes
+*.class
