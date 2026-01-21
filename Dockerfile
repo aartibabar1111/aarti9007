@@ -3,8 +3,8 @@ FROM tomcat:9.0-jdk17
 # Remove default Tomcat apps
 RUN rm -rf /usr/local/tomcat/webapps/*
 
-# Copy ROOT.war from dist folder into Tomcat
-COPY dist/ROOT.war /usr/local/tomcat/webapps/ROOT.war
+# Copy WAR file (path relative to build context)
+COPY amb1/dist/amb1.war /usr/local/tomcat/webapps/ROOT.war
 
 EXPOSE 8080
 
