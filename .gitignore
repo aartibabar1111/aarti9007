@@ -1,5 +1,17 @@
-# NetBeans private files
-/nbproject/private/
+# NetBeans
+nbproject/private/
+build/
+dist/
 
-# Compiled Java classes
+# Java
 *.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
